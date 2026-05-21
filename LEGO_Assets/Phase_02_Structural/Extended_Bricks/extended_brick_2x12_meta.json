@@ -1,0 +1,423 @@
+{
+    "element_id": "extended_brick_2x12",
+    "dimensions": {
+        "length": 12,
+        "width": 2,
+        "height": 1.2
+    },
+    "connection_points": {
+        "studs": [
+            {
+                "id": "Stud_0_0",
+                "position": [
+                    0.5,
+                    0.5,
+                    1.2
+                ]
+            },
+            {
+                "id": "Stud_0_1",
+                "position": [
+                    0.5,
+                    1.5,
+                    1.2
+                ]
+            },
+            {
+                "id": "Stud_1_0",
+                "position": [
+                    1.5,
+                    0.5,
+                    1.2
+                ]
+            },
+            {
+                "id": "Stud_1_1",
+                "position": [
+                    1.5,
+                    1.5,
+                    1.2
+                ]
+            },
+            {
+                "id": "Stud_2_0",
+                "position": [
+                    2.5,
+                    0.5,
+                    1.2
+                ]
+            },
+            {
+                "id": "Stud_2_1",
+                "position": [
+                    2.5,
+                    1.5,
+                    1.2
+                ]
+            },
+            {
+                "id": "Stud_3_0",
+                "position": [
+                    3.5,
+                    0.5,
+                    1.2
+                ]
+            },
+            {
+                "id": "Stud_3_1",
+                "position": [
+                    3.5,
+                    1.5,
+                    1.2
+                ]
+            },
+            {
+                "id": "Stud_4_0",
+                "position": [
+                    4.5,
+                    0.5,
+                    1.2
+                ]
+            },
+            {
+                "id": "Stud_4_1",
+                "position": [
+                    4.5,
+                    1.5,
+                    1.2
+                ]
+            },
+            {
+                "id": "Stud_5_0",
+                "position": [
+                    5.5,
+                    0.5,
+                    1.2
+                ]
+            },
+            {
+                "id": "Stud_5_1",
+                "position": [
+                    5.5,
+                    1.5,
+                    1.2
+                ]
+            },
+            {
+                "id": "Stud_6_0",
+                "position": [
+                    6.5,
+                    0.5,
+                    1.2
+                ]
+            },
+            {
+                "id": "Stud_6_1",
+                "position": [
+                    6.5,
+                    1.5,
+                    1.2
+                ]
+            },
+            {
+                "id": "Stud_7_0",
+                "position": [
+                    7.5,
+                    0.5,
+                    1.2
+                ]
+            },
+            {
+                "id": "Stud_7_1",
+                "position": [
+                    7.5,
+                    1.5,
+                    1.2
+                ]
+            },
+            {
+                "id": "Stud_8_0",
+                "position": [
+                    8.5,
+                    0.5,
+                    1.2
+                ]
+            },
+            {
+                "id": "Stud_8_1",
+                "position": [
+                    8.5,
+                    1.5,
+                    1.2
+                ]
+            },
+            {
+                "id": "Stud_9_0",
+                "position": [
+                    9.5,
+                    0.5,
+                    1.2
+                ]
+            },
+            {
+                "id": "Stud_9_1",
+                "position": [
+                    9.5,
+                    1.5,
+                    1.2
+                ]
+            },
+            {
+                "id": "Stud_10_0",
+                "position": [
+                    10.5,
+                    0.5,
+                    1.2
+                ]
+            },
+            {
+                "id": "Stud_10_1",
+                "position": [
+                    10.5,
+                    1.5,
+                    1.2
+                ]
+            },
+            {
+                "id": "Stud_11_0",
+                "position": [
+                    11.5,
+                    0.5,
+                    1.2
+                ]
+            },
+            {
+                "id": "Stud_11_1",
+                "position": [
+                    11.5,
+                    1.5,
+                    1.2
+                ]
+            }
+        ],
+        "tubes": [
+            {
+                "id": "Tube_0_0",
+                "position": [
+                    0.5,
+                    0.5,
+                    0
+                ]
+            },
+            {
+                "id": "Tube_0_1",
+                "position": [
+                    0.5,
+                    1.5,
+                    0
+                ]
+            },
+            {
+                "id": "Tube_1_0",
+                "position": [
+                    1.5,
+                    0.5,
+                    0
+                ]
+            },
+            {
+                "id": "Tube_1_1",
+                "position": [
+                    1.5,
+                    1.5,
+                    0
+                ]
+            },
+            {
+                "id": "Tube_2_0",
+                "position": [
+                    2.5,
+                    0.5,
+                    0
+                ]
+            },
+            {
+                "id": "Tube_2_1",
+                "position": [
+                    2.5,
+                    1.5,
+                    0
+                ]
+            },
+            {
+                "id": "Tube_3_0",
+                "position": [
+                    3.5,
+                    0.5,
+                    0
+                ]
+            },
+            {
+                "id": "Tube_3_1",
+                "position": [
+                    3.5,
+                    1.5,
+                    0
+                ]
+            },
+            {
+                "id": "Tube_4_0",
+                "position": [
+                    4.5,
+                    0.5,
+                    0
+                ]
+            },
+            {
+                "id": "Tube_4_1",
+                "position": [
+                    4.5,
+                    1.5,
+                    0
+                ]
+            },
+            {
+                "id": "Tube_5_0",
+                "position": [
+                    5.5,
+                    0.5,
+                    0
+                ]
+            },
+            {
+                "id": "Tube_5_1",
+                "position": [
+                    5.5,
+                    1.5,
+                    0
+                ]
+            },
+            {
+                "id": "Tube_6_0",
+                "position": [
+                    6.5,
+                    0.5,
+                    0
+                ]
+            },
+            {
+                "id": "Tube_6_1",
+                "position": [
+                    6.5,
+                    1.5,
+                    0
+                ]
+            },
+            {
+                "id": "Tube_7_0",
+                "position": [
+                    7.5,
+                    0.5,
+                    0
+                ]
+            },
+            {
+                "id": "Tube_7_1",
+                "position": [
+                    7.5,
+                    1.5,
+                    0
+                ]
+            },
+            {
+                "id": "Tube_8_0",
+                "position": [
+                    8.5,
+                    0.5,
+                    0
+                ]
+            },
+            {
+                "id": "Tube_8_1",
+                "position": [
+                    8.5,
+                    1.5,
+                    0
+                ]
+            },
+            {
+                "id": "Tube_9_0",
+                "position": [
+                    9.5,
+                    0.5,
+                    0
+                ]
+            },
+            {
+                "id": "Tube_9_1",
+                "position": [
+                    9.5,
+                    1.5,
+                    0
+                ]
+            },
+            {
+                "id": "Tube_10_0",
+                "position": [
+                    10.5,
+                    0.5,
+                    0
+                ]
+            },
+            {
+                "id": "Tube_10_1",
+                "position": [
+                    10.5,
+                    1.5,
+                    0
+                ]
+            },
+            {
+                "id": "Tube_11_0",
+                "position": [
+                    11.5,
+                    0.5,
+                    0
+                ]
+            },
+            {
+                "id": "Tube_11_1",
+                "position": [
+                    11.5,
+                    1.5,
+                    0
+                ]
+            }
+        ],
+        "special": []
+    },
+    "bounding_box": {
+        "min": [
+            0,
+            0,
+            0
+        ],
+        "max": [
+            12.0,
+            2.0,
+            1.2
+        ]
+    },
+    "category": "extended_brick",
+    "color_slots": [
+        "primary"
+    ],
+    "physics": {
+        "mass": 27.36,
+        "center_of_mass": [
+            6.0,
+            1.0,
+            0.6
+        ]
+    }
+}

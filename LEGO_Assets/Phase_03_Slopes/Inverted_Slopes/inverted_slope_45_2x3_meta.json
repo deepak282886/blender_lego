@@ -1,0 +1,88 @@
+{
+  "element_id": "inverted_slope_45_2x3",
+  "dimensions": {
+    "length": 3,
+    "width": 2,
+    "height": 1.2
+  },
+  "connection_points": {
+    "studs": [
+      {
+        "id": "Stud_0_0",
+        "position": [
+          0.5,
+          0.5,
+          1.2
+        ]
+      },
+      {
+        "id": "Stud_2_0",
+        "position": [
+          2.5,
+          0.5,
+          1.2
+        ]
+      },
+      {
+        "id": "Stud_0_1",
+        "position": [
+          0.5,
+          1.5,
+          1.2
+        ]
+      },
+      {
+        "id": "Stud_2_1",
+        "position": [
+          2.5,
+          1.5,
+          1.2
+        ]
+      }
+    ],
+    "tubes": [
+      {
+        "id": "Tube_1_0",
+        "position": [
+          1.5,
+          0.5,
+          1.2
+        ]
+      },
+      {
+        "id": "Tube_1_1",
+        "position": [
+          1.5,
+          1.5,
+          1.2
+        ]
+      }
+    ],
+    "special": []
+  },
+  "bounding_box": {
+    "min": [
+      0,
+      0,
+      0
+    ],
+    "max": [
+      3.0,
+      2.0,
+      1.2
+    ]
+  },
+  "category": "inverted_slope",
+  "subcategory": "45_degree",
+  "color_slots": [
+    "primary"
+  ],
+  "physics": {
+    "mass": 13.8,
+    "center_of_mass": [
+      1.5,
+      1.0,
+      0.6
+    ]
+  }
+}

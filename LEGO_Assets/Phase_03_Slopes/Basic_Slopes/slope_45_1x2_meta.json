@@ -1,0 +1,47 @@
+{
+  "element_id": "slope_45_1x2",
+  "dimensions": {
+    "length": 2,
+    "width": 1,
+    "height": 1
+  },
+  "connection_points": {
+    "studs": [
+      {
+        "id": "Stud_0_0",
+        "position": [
+          1.5,
+          0.5,
+          1.2
+        ]
+      }
+    ],
+    "tubes": [
+      {
+        "id": "Tube_0_0",
+        "position": [
+          1.5,
+          0.5,
+          0
+        ]
+      }
+    ],
+    "special": []
+  },
+  "bounding_box": {
+    "min": [
+      0,
+      0,
+      0
+    ],
+    "max": [
+      2.0,
+      1.0,
+      1.2
+    ]
+  },
+  "category": "basic_slope",
+  "color_slots": [
+    "primary"
+  ]
+}

@@ -1,0 +1,135 @@
+{
+    "element_id": "basic_plate_1x6",
+    "dimensions": {
+        "length": 6,
+        "width": 1,
+        "height": 0.4
+    },
+    "connection_points": {
+        "studs": [
+            {
+                "id": "Stud_0_0",
+                "position": [
+                    0.5,
+                    0.5,
+                    0.4
+                ]
+            },
+            {
+                "id": "Stud_1_0",
+                "position": [
+                    1.5,
+                    0.5,
+                    0.4
+                ]
+            },
+            {
+                "id": "Stud_2_0",
+                "position": [
+                    2.5,
+                    0.5,
+                    0.4
+                ]
+            },
+            {
+                "id": "Stud_3_0",
+                "position": [
+                    3.5,
+                    0.5,
+                    0.4
+                ]
+            },
+            {
+                "id": "Stud_4_0",
+                "position": [
+                    4.5,
+                    0.5,
+                    0.4
+                ]
+            },
+            {
+                "id": "Stud_5_0",
+                "position": [
+                    5.5,
+                    0.5,
+                    0.4
+                ]
+            }
+        ],
+        "tubes": [
+            {
+                "id": "Tube_0_0",
+                "position": [
+                    0.5,
+                    0.5,
+                    0
+                ]
+            },
+            {
+                "id": "Tube_1_0",
+                "position": [
+                    1.5,
+                    0.5,
+                    0
+                ]
+            },
+            {
+                "id": "Tube_2_0",
+                "position": [
+                    2.5,
+                    0.5,
+                    0
+                ]
+            },
+            {
+                "id": "Tube_3_0",
+                "position": [
+                    3.5,
+                    0.5,
+                    0
+                ]
+            },
+            {
+                "id": "Tube_4_0",
+                "position": [
+                    4.5,
+                    0.5,
+                    0
+                ]
+            },
+            {
+                "id": "Tube_5_0",
+                "position": [
+                    5.5,
+                    0.5,
+                    0
+                ]
+            }
+        ],
+        "special": []
+    },
+    "bounding_box": {
+        "min": [
+            0,
+            0,
+            0
+        ],
+        "max": [
+            6.0,
+            1.0,
+            0.4
+        ]
+    },
+    "category": "basic_plate",
+    "color_slots": [
+        "primary"
+    ],
+    "physics": {
+        "mass": 2.28,
+        "center_of_mass": [
+            3.0,
+            0.5,
+            0.2
+        ]
+    }
+}

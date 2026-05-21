@@ -1,0 +1,55 @@
+{
+    "element_id": "basic_brick_1x1",
+    "dimensions": {
+        "length": 1,
+        "width": 1,
+        "height": 1.2
+    },
+    "connection_points": {
+        "studs": [
+            {
+                "id": "Stud_0_0",
+                "position": [
+                    0.5,
+                    0.5,
+                    1.2
+                ]
+            }
+        ],
+        "tubes": [
+            {
+                "id": "Tube_0_0",
+                "position": [
+                    0.5,
+                    0.5,
+                    0
+                ]
+            }
+        ],
+        "special": []
+    },
+    "bounding_box": {
+        "min": [
+            0,
+            0,
+            0
+        ],
+        "max": [
+            1.0,
+            1.0,
+            1.2
+        ]
+    },
+    "category": "basic_brick",
+    "color_slots": [
+        "primary"
+    ],
+    "physics": {
+        "mass": 1.14,
+        "center_of_mass": [
+            0.5,
+            0.5,
+            0.6
+        ]
+    }
+}

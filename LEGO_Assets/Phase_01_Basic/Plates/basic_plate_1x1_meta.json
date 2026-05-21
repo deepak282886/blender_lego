@@ -1,0 +1,55 @@
+{
+    "element_id": "basic_plate_1x1",
+    "dimensions": {
+        "length": 1,
+        "width": 1,
+        "height": 0.4
+    },
+    "connection_points": {
+        "studs": [
+            {
+                "id": "Stud_0_0",
+                "position": [
+                    0.5,
+                    0.5,
+                    0.4
+                ]
+            }
+        ],
+        "tubes": [
+            {
+                "id": "Tube_0_0",
+                "position": [
+                    0.5,
+                    0.5,
+                    0
+                ]
+            }
+        ],
+        "special": []
+    },
+    "bounding_box": {
+        "min": [
+            0,
+            0,
+            0
+        ],
+        "max": [
+            1.0,
+            1.0,
+            0.4
+        ]
+    },
+    "category": "basic_plate",
+    "color_slots": [
+        "primary"
+    ],
+    "physics": {
+        "mass": 0.38,
+        "center_of_mass": [
+            0.5,
+            0.5,
+            0.2
+        ]
+    }
+}

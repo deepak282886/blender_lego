@@ -1,0 +1,88 @@
+{
+  "element_id": "wedge_2x2_left",
+  "dimensions": {
+    "length": 2,
+    "width": 2,
+    "height": 1
+  },
+  "connection_points": {
+    "studs": [
+      {
+        "id": "Stud_0",
+        "position": [
+          0.5,
+          0.5,
+          1.2
+        ]
+      },
+      {
+        "id": "Stud_1",
+        "position": [
+          0.5,
+          1.5,
+          1.2
+        ]
+      },
+      {
+        "id": "Stud_2",
+        "position": [
+          1.5,
+          1.5,
+          1.2
+        ]
+      }
+    ],
+    "tubes": [
+      {
+        "id": "Tube_0",
+        "position": [
+          0.5,
+          0.5,
+          0
+        ]
+      },
+      {
+        "id": "Tube_1",
+        "position": [
+          0.5,
+          1.5,
+          0
+        ]
+      },
+      {
+        "id": "Tube_2",
+        "position": [
+          1.5,
+          1.5,
+          0
+        ]
+      }
+    ],
+    "special": []
+  },
+  "bounding_box": {
+    "min": [
+      0,
+      0,
+      0
+    ],
+    "max": [
+      2.0,
+      2.0,
+      1.2
+    ]
+  },
+  "category": "wedge",
+  "subcategory": "left",
+  "color_slots": [
+    "primary"
+  ],
+  "physics": {
+    "mass": 7.2,
+    "center_of_mass": [
+      1.0,
+      1.0,
+      0.48
+    ]
+  }
+}
