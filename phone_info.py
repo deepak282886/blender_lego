@@ -5,7 +5,7 @@ and saves it to a JSON file for further processing.
 
 Usage:
 1. Run from command line: 
-   blender --background "C:/Users/deepa/blender_lego/mobile.blend" --python "C:/Users/deepa/blender_lego/phone_info.py"
+   blender --background "/mobile.blend" --python "/phone_info.py"
 2. The extracted data will be saved to the specified output path
 """
 
@@ -455,7 +455,7 @@ if __name__ == "__main__":
         bpy.ops.wm.read_factory_settings(use_empty=False)
     
     # Specify the path for output
-    OUTPUT_FILE_PATH = "C:/Users/deepa/blender_lego/phone_model_data.json"
+    OUTPUT_FILE_PATH = "/phone_model_data.json"
     
     print("Starting phone model extraction script...")
     print(f"Blender version: {bpy.app.version_string}")

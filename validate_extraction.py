@@ -135,7 +135,7 @@ def provide_recommendations(data):
     print("4. Optimize the model for the final result")
 
 def main():
-    filepath = "C:/Users/deepa/blender_lego/phone_model_data.json"
+    filepath = "/phone_model_data.json"
     
     if not os.path.exists(filepath):
         print(f"Error: File not found at {filepath}")

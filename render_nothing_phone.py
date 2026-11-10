@@ -4,7 +4,7 @@ This script adjusts the positioning of components and renders the final model
 
 Usage:
 1. Run from command line: 
-   blender "C:/Users/deepa/blender_lego/nothing_phone.blend" --python "C:/Users/deepa/blender_lego/render_nothing_phone.py"
+   blender "/nothing_phone.blend" --python "/render_nothing_phone.py"
 2. The rendered image will be saved as "nothing_phone_render.png"
 """
 
@@ -14,7 +14,7 @@ import os
 from mathutils import Vector
 
 # Configuration
-OUTPUT_RENDER = "C:/Users/deepa/blender_lego/nothing_phone_render.png"
+OUTPUT_RENDER = "/nothing_phone_render.png"
 RENDER_RESOLUTION_X = 1920
 RENDER_RESOLUTION_Y = 1080
 

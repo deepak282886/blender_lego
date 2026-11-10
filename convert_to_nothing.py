@@ -8,7 +8,7 @@ This script transforms an iPhone model into a Nothing Phone style by:
 
 Usage:
 1. Run from command line: 
-   blender --background "C:/Users/deepa/blender_lego/mobile.blend" --python "C:/Users/deepa/blender_lego/convert_to_nothing.py"
+   blender --background "/mobile.blend" --python "/convert_to_nothing.py"
 2. The transformed model will be saved as "nothing_phone.blend"
 """
 
@@ -25,8 +25,8 @@ from mathutils import Vector, Matrix
 # -------------------------------------------------------------------------
 
 # File paths
-JSON_DATA_PATH = "C:/Users/deepa/blender_lego/phone_model_data.json"
-OUTPUT_BLEND = "C:/Users/deepa/blender_lego/nothing_phone.blend"
+JSON_DATA_PATH = "/phone_model_data.json"
+OUTPUT_BLEND = "/nothing_phone.blend"
 
 # Nothing Phone design options
 BACK_TRANSPARENCY = 0.8  # 0.0 = opaque, 1.0 = fully transparent
@@ -724,7 +724,7 @@ if __name__ == "__main__":
     # Load the blend file if it's not already loaded
     if len(bpy.data.objects) <= 1:  # Only default cube
         try:
-            bpy.ops.wm.open_mainfile(filepath="C:/Users/deepa/blender_lego/mobile.blend")
+            bpy.ops.wm.open_mainfile(filepath="/mobile.blend")
             print("Loaded mobile.blend file")
         except Exception as e:
             print(f"Error loading blend file: {str(e)}")
